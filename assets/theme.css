@@ -69,3 +69,6 @@ body{background-color:var(--paper);background-image:radial-gradient(#88888814 .6
  .case .case-intro{grid-template-columns:1fr;gap:24px}
  .case .case-intro>p{max-width:640px;padding-top:0}
 }
+
+/* Square imagery across product detail pages, including mobile. */
+.case-gallery img,.project-detail-row img{border-radius:0}
