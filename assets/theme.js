@@ -47,6 +47,7 @@ document.addEventListener('DOMContentLoaded',function(){
  const category=Object.hasOwn(labels,params.get('category'))?params.get('category'):'all';
  const preview=location.pathname==='/work-preview.html'||params.get('view')==='preview';
  const home=preview?'/work-preview.html':'/';
+ if(preview){labels.movement='Technical design';labels.lifestyle='Lifestyle athleisure';}
  const grid=document.querySelector('#projects');
  const filters=Array.from(document.querySelectorAll('[data-filter]'));
  function destination(cat){return home+'?category='+cat+'#work';}

@@ -6,3 +6,5 @@
 @media(max-width:390px){.category-grid{grid-template-columns:1fr}.category-photo{aspect-ratio:4/5}h1{font-size:36px}}
 
 .category-photo{background:transparent}.category-photo img{object-fit:contain;object-position:center bottom}.category-photo:not(.bag-photo) img{padding-top:20px}
+
+.category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.category-card{grid-template-columns:1fr}.category-photo{grid-column:1;grid-row:1;aspect-ratio:4/5;height:auto}.category-copy{grid-column:1;grid-row:2;padding:30px}.category-copy h2{font-size:clamp(28px,2.5vw,40px)}.category-brands{display:inline-block;margin-top:8px;color:var(--muted);font-size:.85em}.category-copy .eyebrow,.feature-copy .eyebrow{font-variant-numeric:tabular-nums}@media(max-width:650px){.category-grid{grid-template-columns:1fr}.category-photo{aspect-ratio:4/5}}
