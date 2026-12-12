@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded',function(){
 
 /* Category context lives in the URL, so new tabs, refresh and Back retain it. */
 document.addEventListener('DOMContentLoaded',function(){
- const labels={all:'All work',movement:'Technical apparel',athleisure:'Athleisure',lifestyle:'Lifestyle',everyday:'Bags',intimates:'Intimates'};
+ const labels={all:'All work',movement:'Technical design',athleisure:'Athleisure',lifestyle:'Lifestyle athleisure',everyday:'Bags',intimates:'Intimates'};
  const params=new URLSearchParams(location.search);
  const category=Object.hasOwn(labels,params.get('category'))?params.get('category'):'all';
  const preview=location.pathname==='/work-preview.html'||params.get('view')==='preview';
