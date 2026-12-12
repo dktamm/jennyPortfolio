@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded',function(){
  if(preview){labels.movement='Technical design';labels.lifestyle='Lifestyle athleisure';}
  const grid=document.querySelector('#projects');
  const filters=Array.from(document.querySelectorAll('[data-filter]'));
- function destination(cat){return home+'?category='+cat+'#work';}
+ function destination(cat){return home+(preview?'?v=4&category=':'?category=')+cat+'#work';}
  function apply(cat,update){
    if(!Object.hasOwn(labels,cat))cat='all';
    if(grid){
